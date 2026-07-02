@@ -1,0 +1,20 @@
+body{
+font-family: Arial, sans-serif;
+}
+
+nav a{
+font-weight:bold;
+transition:0.3s;
+}
+
+button{
+transition:0.3s;
+}
+
+img{
+transition:0.5s;
+}
+
+img:hover{
+transform:scale(1.03);
+}
